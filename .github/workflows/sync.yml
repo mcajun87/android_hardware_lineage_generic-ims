@@ -21,7 +21,7 @@ jobs:
       - name: Align and push
         env:
           UPSTREAM: https://github.com/LineageOS/android_hardware_lineage_generic-ims.git
-          BRANCH: lineage-24.0
+          BRANCH: 'lineage-24.0'
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -uo pipefail
